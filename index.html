@@ -7,22 +7,35 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div>    
+    <h1>Mystery Machine</h1>
+    <div id="mainDiv">
+
+
+        <div id="leftDiv">  
+
     <input type="text" placeholder="text to encrypt" id="inputText">
     <input type="text" placeholder="key" id="inputKeyClose">
     <button id="generateSecretBtn" onclick="encrypt()">Encrypt</button>
     <p id="closedSecretP"></p>
-</div>
-<div>
     <button id="generateKeyBtn" onclick="generateKey()">Generate Key</button>
     <p id="generatedKeyP"></p>
+
+
 </div>
-<div>
+
+
+
+
+
+<div id="rightDiv">
     <input type="text" placeholder="text to decrypt" id="inputSecret">
     <input type="text" placeholder="key" id="inputKeyOpen">
     <button id="translateSecretBtn" onclick="decrypt()">Decrypt</button>
     <p id="openedSecretP"></p>
 </div>
+
+    </div>
+    
 
 
 
