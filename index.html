@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mysteryMachine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>    
+    <input type="text" placeholder="text to encrypt" id="inputText">
+    <input type="text" placeholder="key" id="inputKeyClose">
+    <button id="generateSecretBtn" onclick="encrypt()">Encrypt</button>
+    <p id="closedSecretP"></p>
+</div>
+<div>
+    <button id="generateKeyBtn" onclick="generateKey()">Generate Key</button>
+    <p id="generatedKeyP"></p>
+</div>
+<div>
+    <input type="text" placeholder="text to decrypt" id="inputSecret">
+    <input type="text" placeholder="key" id="inputKeyOpen">
+    <button id="translateSecretBtn" onclick="decrypt()">Decrypt</button>
+    <p id="openedSecretP"></p>
+</div>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
