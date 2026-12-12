@@ -45,6 +45,7 @@ function encrypt (){
         spinnerKey = spinnerKey.concat(keyArray)
     }
 
+    cipherSpinningArray = rightSpin(cipherSpinningArray, textToEncrypt.length)
     cipherSpinningArray = rightSpin(cipherSpinningArray, spinnerKey[0])
     for (let i = 0; i < textToEncrypt.length; i++){  //karakterenként ciklus
         let characterIndex = charactersText.indexOf(textToEncrypt[i])
@@ -69,6 +70,7 @@ function decrypt (){
         spinnerKey = spinnerKey.concat(keyArray)
     }
 
+    cipherSpinningArray = rightSpin(cipherSpinningArray, myth.length)
     cipherSpinningArray = rightSpin(cipherSpinningArray, spinnerKey[0])
     for (let i = 0; i < myth.length; i++){
         let characterIndex = cipherSpinningArray.indexOf(myth[i])
@@ -88,4 +90,3 @@ Math.random jobb alternatíva
 többször átfuttatni a szöveget automatikusan a rendszeren, a kulcsban lenne megadva hányszor
 több forgó array, akár további számokkal(forgást mutatva) valamint további cipher arrayek egybe rakva
 */
-
