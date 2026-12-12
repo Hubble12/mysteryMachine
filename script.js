@@ -7,7 +7,6 @@ const cipherA = ["fég", "tée", "aic", "plk", "jhz", "mkl", "mek", "ííe", "é
 const cipherB = [".", "4", "7", "Q", "N", "S", "V", "Y", "8", "T", "W", "Á", "@", "!", "6", "R", "3", "É", "Ő", "Ű", "#", "&", "X", "0", "9", "U", "O", "K", "Z", "J", "1", "P", "Í", "L", "2", "M", "Ó", "Ú", "?", "Ü", "Ö", "5", "€", ",", "g", "p", "D", "t", "u", "G", "r", "H", "m", "q", "v", "l", "i", "s", "á", "é", "ó", "ö", "w", "n", "F", "a", "b", "f", "C", "e", "o", "I", "h", "z", "ő", "ú", "B", "j", "x", "í", "E", "k", "ü", "y", "A", "c", "ű", "d"]
 
 
-
 function rightSpin (arrayToSpin, num){
     for (let i = 0; i < num; i++){
         arrayToSpin.unshift(arrayToSpin.pop());
@@ -17,11 +16,23 @@ function rightSpin (arrayToSpin, num){
 
 
 function generateKey(){
+    let cryptoArray = new Int32Array(12)
+    //alert(cryptoArray)
+    let cryptoNumbers = crypto.getRandomValues(cryptoArray)
+    //alert(cryptoNumbers)
     let numberList = []
+
+    for(let i = 0; i<cryptoNumbers.length; i++){
+        if(cryptoNumbers[i]<0){
+            cryptoNumbers[i] = cryptoNumbers[i] * -1
+        }
+        cryptoNumbers[i] = Math.floor(cryptoNumbers[i]/10000)
+    }
+
     let generatedKey = "";
-    for (let i = 0; i < 10; i++) {
-        let randomNum = Math.floor(Math.random() * 5000) + 1
-        numberList.push(randomNum)
+    for (let i = 0; i < cryptoNumbers.length; i++) {
+        //let randomNum = Math.floor(Math.random() * 5000) + 1
+        numberList.push(cryptoNumbers[i])
     }
 
     generatedKey=numberList[0]
@@ -86,7 +97,7 @@ function decrypt (){
 Továbbfejlesztés:
 Hoszabb kulcs
 Kulcsból kivenni a #-eket, és négyesével felbontani
-Math.random jobb alternatíva
+Math.random jobb alternatíva (ez már meg van oldva)
 többször átfuttatni a szöveget automatikusan a rendszeren, a kulcsban lenne megadva hányszor
 több forgó array, akár további számokkal(forgást mutatva) valamint további cipher arrayek egybe rakva
 */
