@@ -93,6 +93,19 @@ function decrypt (){
 
 
 
+function info(){
+    alert("Bal Oldalon: írj be egy szöveget a 'text to encrypt' mezőbe amit titkosítani szeretnél! Kattints a 'Generate Key' gombra és a kapott kulcsot másold be a 'key' mezőbe! Ezután az 'Encrypt gomb titkosítani fogja a szöveget. \n \n Jobb oldalon: A megfelelő szöveg és kulcs párral visszafejthető a szöveg. \n \n Left side: Write a text into the 'text to encrypt' input that you want to encrypt. Click on the 'Generate Key' button and copy the resulting key into the 'key' input. Then the 'Encrypt' button will encrypt the text. \n \n Right side: with the combination of the correct taxt and key the text can be decrypted.")
+}
+
+function info2(){
+    alert("A program bizonyos speciális karaktereket nem képes feldolgozni. A használható speciális karakterek: # & ? ! . , \n \n This program cannot comprehend certain special characters. The following special characters can be used: # & ? ! . ,")
+}
+
+function info3(){
+    alert("Ez a titkosító program nem felel meg modern titkosítási szabványoknak. Ez csupán egy kísérleti projekt. Ne használd fontos információk titkosítására! \n \n This encryption program does not meet modern cryptographic standards. This is a purely experimental project. Do not use it to encrypt important informations!")
+}
+
+
 /*
 Továbbfejlesztés:
 Hoszabb kulcs

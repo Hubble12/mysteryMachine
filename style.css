@@ -43,5 +43,14 @@ button{
     margin: auto;
     margin-top: 10px;
     height: 30px;
-    width: 100px;
+    width: 120px;
+}
+
+#warningButton{
+    background-color: red;
+    color: white;
+}
+
+#warningButton:hover{
+    background-color: crimson;
 }
